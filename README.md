@@ -1,2 +1,2 @@
-# Teste-autenticacao-dio
+# Teste para Autenticação  - DIO
 Esse repositório é para fazer a autenticação seguindo a aula da dio
