@@ -12,6 +12,6 @@ Agora estou fazendo essa tarefinha para ***concluir a atividade!***
 
 ### Eu e meu cachorro quando eramos bebês: 
 
-
+<img src="https://imgur.com/a/J51pAS1" width="500" />
 
 É isso! espero que gostem! segue o link para meu [linkedin](www.linkedin.com/in/nívea-domingues-batoni-a4398a358) 
