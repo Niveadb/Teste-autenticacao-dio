@@ -10,8 +10,10 @@ Agora estou fazendo essa tarefinha para ***concluir a atividade!***
 3. Tenho um cachorro de 16 aninhos, ele se chama Nicky
 4. Eu tenho um namorado lindo que eu conheci na Empresa Junior  
 
-### Eu e meu cachorro quando eramos bebês: 
+### Meu departamento na unesp: 
 
-<img src="https://imgur.com/a/J51pAS1" width="500" />
+
+![DEMAC](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSApAFMP33z42-Uhdq4T2WqqEkmqbuZBxM49A&s)
+
 
 É isso! espero que gostem! segue o link para meu [linkedin](www.linkedin.com/in/nívea-domingues-batoni-a4398a358) 
