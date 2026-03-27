@@ -4,6 +4,12 @@ Olá! Eu sou a **Nívea**, e vim aqui para fazer um **desafio** da plataforma DI
 
 Agora estou fazendo essa tarefinha para ***concluir a atividade!***
 
+# **IMPORTANTE**
+
+eu já tenho um repositório que ajudei como contribuidora aqui nessa conta minha! E nele fiz varias atividades colaborativas! espero que conte para o desfio!
+> segue o link: 
+[Repositório em Colab](https://github.com/Renan-Cazelotto/ippd-renazito)
+
 ## Curiosidades sobre mim:
 1. Eu trabalho em uma Empresa Junior, a Info Jr!
 2. Eu faço faculdade de ciências da computação na UNESP
