@@ -4,6 +4,9 @@ Olá! Eu sou a **Nívea**, e vim aqui para fazer um **desafio** da plataforma DI
 
 Agora estou fazendo essa tarefinha para ***concluir a atividade!***
 
+## Terceiro desafio!
+Agora já é dia 11/04 e estou fazendo o último móduolo da dio! Essou fazendo algumas alterações e abrindo issues! Fiz um project também XD
+
 # **IMPORTANTE**
 
 eu já tenho um repositório que ajudei como contribuidora aqui nessa conta minha! E nele fiz varias atividades colaborativas! espero que conte para o desfio!
